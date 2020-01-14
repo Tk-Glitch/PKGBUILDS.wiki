@@ -10,13 +10,17 @@ If you want to use patches that aren't already provided by wine-tkg-git, you can
 ## DEPENDENCIES
 On Arch and other pacman distros, the PKGBUILD will resolve the required dependencies for you.
 
+-----
+
 **For Ubuntu/Debian and derivatives the bare minimum would be:**
 (sudo apt install)
 `
 bison flex schedtool libfreetype6-dev xserver-xorg-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gcc-multilib g++-multilib libfreetype6-dev:i386 xserver-xorg-dev:i386 libgstreamer1.0-dev:i386 libgstreamer-plugins-base1.0-dev:i386 curl fontforge fonttools libsdl2-dev python3-tk libvulkan1 libvulkan1:i386
 `
 
-**For proton-tkg you'll also need Steam.**
+For proton-tkg you'll also need Steam.
+
+-----
 
 **For Fedora, you'll need:**
 (sudo dnf install)
@@ -30,4 +34,4 @@ git make ccache mingw32-gcc mingw64-gcc SDL2-devel openal-soft-devel opencl-head
 pkgconf.i686 glibc-devel.i686 libX11-devel.i686 libXcomposite-devel.i686 libXcursor-devel.i686 libXext-devel.i686 libXi-devel.i686 libXinerama-devel.i686 libxml2-devel.i686 libXmu-devel.i686 libXrandr-devel.i686 libXrender-devel.i686 libxslt-devel.i686 libXxf86vm-devel.i686 mesa-libGL-devel.i686 mesa-libGLU-devel.i686 ncurses-devel.i686 openldap-devel.i686 freetype-devel.i686 SDL2-devel.i686 openal-soft-devel.i686 ocl-icd-devel.i686 libFAudio-devel.i686 libvkd3d-devel.i686 lcms2-devel.i686 gstreamer1-devel.i686 gstreamer1-plugins-base-devel.i686 gtk3-devel.i686 libva-devel.i686 giflib-devel.i686 libpcap-devel.i686 libXxf86dga-devel.i686 mesa-libOSMesa-devel.i686 libgphoto2-devel.i686 libusb-devel.i686 alsa-lib-devel.i686 cups-devel.i686 dbus-devel.i686 fontconfig-devel.i686 libpng-devel.i686 libjpeg-turbo-devel.i686 pulseaudio-libs-devel.i686 gnutls-devel.i686 krb5-devel.i686 krb5-libs.i686 libtiff-devel.i686 vulkan-loader-devel.i686 libv4l-devel.i686 gsm-devel.i686 sane-backends-devel.i686 libXfixes-devel.i686
 `
 
-**For proton-tkg you'll also need Steam, which requires enabling its repo.**
+For proton-tkg you'll also need Steam, which requires enabling its repo.
