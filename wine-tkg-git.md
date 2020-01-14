@@ -14,8 +14,15 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 
 **For Ubuntu/Debian and derivatives the bare minimum would be:**
 (sudo apt install)
+
+*64-bit*
 `
-bison flex schedtool libfreetype6-dev xserver-xorg-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gcc-multilib g++-multilib libfreetype6-dev:i386 xserver-xorg-dev:i386 libgstreamer1.0-dev:i386 libgstreamer-plugins-base1.0-dev:i386 curl fontforge fonttools libsdl2-dev python3-tk libvulkan1 libvulkan1:i386
+bison flex schedtool libfreetype6-dev xserver-xorg-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gcc-multilib g++-multilib curl fontforge fonttools libsdl2-dev python3-tk libvulkan1
+`
+
+*32-bit*
+`
+libfreetype6-dev:i386 xserver-xorg-dev:i386 libgstreamer1.0-dev:i386 libgstreamer-plugins-base1.0-dev:i386 libvulkan1:i386
 `
 
 For proton-tkg you'll also need Steam.
