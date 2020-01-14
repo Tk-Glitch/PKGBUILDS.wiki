@@ -17,9 +17,7 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 
 *64-bit*
 
-`
-bison flex schedtool libfreetype6-dev xserver-xorg-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gcc-multilib g++-multilib curl fontforge fonttools libsdl2-dev python3-tk libvulkan1
-`
+`bison flex schedtool libfreetype6-dev xserver-xorg-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gcc-multilib g++-multilib curl fontforge fonttools libsdl2-dev python3-tk libvulkan1`
 
 *32-bit*
 
