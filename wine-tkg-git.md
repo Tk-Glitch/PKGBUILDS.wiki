@@ -17,7 +17,9 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 **Debian based OSes have very poor multilib support, requiring a quirky workaround:**
 
 1- First set `_nomakepkg_midbuild_prompt="true"` in your .cfg file
+
 2- Then install 64-bit dependencies (without the 32-bit ones)
+
 3- Launch wine-tkg-git/proton-tkg build script and wait until the 64-bit side is built, displaying a prompt:
 ```
 64-bit side has been built, 32-bit will follow.
@@ -25,7 +27,9 @@ This is the time to install the 32-bit devel packages you might need.
     When ready, press enter to continue..
 ```
 4- Don't hit enter just yet and install the 32-bit dependencies now, replacing conflicting packages as needed
+
 5- You can now hit enter and wait until the build is done
+
 *For building again, you'll have to re-do steps 2-5 to get back the 64-bit dependencies that got replaced in step 4*
 
 (sudo apt install)
