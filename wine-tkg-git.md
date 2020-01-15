@@ -12,16 +12,29 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 
 -----
 
-**For Ubuntu/Debian and derivatives the bare minimum would be:**
+**For Debian, Ubuntu and derivatives:**
+**Debian based OSes have very poor multilib support, requiring a quirky workaround:**
+1- First set `_nomakepkg_midbuild_prompt="true"` in your .cfg file
+2- Then install 64-bit dependencies (without the 32-bit ones)
+3- Launch wine-tkg-git/proton-tkg build script and wait until the 64-bit side is built, displaying a prompt:
+```
+64-bit side has been built, 32-bit will follow.
+This is the time to install the 32-bit devel packages you might need.
+    When ready, press enter to continue..
+```
+4- Don't hit enter just yet and install the 32-bit dependencies now, replacing conflicting packages as needed
+5- You can now hit enter and wait until the build is done
+*For building again, you'll have to re-do steps 2-5 to get back the 64-bit dependencies that got replaced in step 4*
+
 (sudo apt install)
 
 *64-bit*
 
-`bison flex schedtool libfreetype6-dev xserver-xorg-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gcc-multilib g++-multilib curl fontforge fonttools libsdl2-dev python3-tk libvulkan1`
+`autoconf bison ccache debhelper desktop-file-utils docbook-to-man docbook-utils docbook-xsl flex fontforge gawk gettext libacl1-dev libasound2-dev libcapi20-dev libcloog-ppl1 libcups2-dev libdbus-1-dev libgif-dev libglu1-mesa-dev libgphoto2-dev libgsm1-dev libgtk-3-dev libkrb5-dev liblcms2-dev libldap2-dev libmpg123-dev libncurses5-dev libopenal-dev libosmesa6-dev libpcap-dev libpulse-dev libsane-dev libssl-dev libtiff5-dev libudev-dev libv4l-dev libva-dev libxslt1-dev libxt-dev ocl-icd-opencl-dev oss4-dev prelink sharutils unixodbc-dev valgrind schedtool libfreetype6-dev xserver-xorg-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gcc-multilib g++-multilib curl fonttools libsdl2-dev python3-tk libvulkan1 linux-libc-dev libkdb5-9 libppl14 libcolord2 libvulkan-dev libgnutls28-dev libgstreamer-plugins-base1.0-dev libgstreamer1.0-dev libpng-dev libkadm5clnt-mit11 libkadm5srv-mit11 libavcodec-dev libavutil-dev libswresample-dev libavcodec58 libswresample3 libavutil56 libfaudio0 libfaudio-dev`
 
 *32-bit*
 
-`libfreetype6-dev:i386 xserver-xorg-dev:i386 libgstreamer1.0-dev:i386 libgstreamer-plugins-base1.0-dev:i386 libvulkan1:i386`
+`libacl1-dev:i386 libasound2-dev:i386 libcapi20-dev:i386 libcloog-ppl1:i386 libcups2-dev:i386 libdbus-1-dev:i386 libgif-dev:i386 libglu1-mesa-dev:i386 libgphoto2-dev:i386 libgsm1-dev:i386 libgtk-3-dev:i386 libkrb5-dev:i386 liblcms2-dev:i386 libldap2-dev:i386 libmpg123-dev:i386 libncurses5-dev:i386 libopenal-dev:i386 libosmesa6-dev:i386 libpcap-dev:i386 libpulse-dev:i386 libsane-dev:i386 libssl-dev:i386 libtiff5-dev:i386 libudev-dev:i386 libv4l-dev:i386 libva-dev:i386 libxslt1-dev:i386 libxt-dev:i386 libfreetype6-dev:i386 xserver-xorg-dev:i386 libgstreamer1.0-dev:i386 libgstreamer-plugins-base1.0-dev:i386 libvulkan-dev:i386 libvulkan1:i386 libpng-dev:i386 libkadm5clnt-mit11:i386 libkadm5srv-mit11:i386 libsdl2-dev:i386 libavcodec-dev:i386 libavutil-dev:i386 libswresample-dev:i386 libavcodec58:i386 libswresample3:i386 libavutil56:i386 libfaudio0:i386 libfaudio-dev:i386`
 
 For proton-tkg you'll also need Steam.
 
