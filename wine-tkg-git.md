@@ -14,7 +14,7 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 
 **For Debian, Ubuntu and derivatives:**
 
-**Debian based OSes have very poor multilib support, requiring a quirky workaround:**
+**Debian based OSes have extremely poor multilib support, requiring a quirky workaround:**
 
 1- First set `_nomakepkg_midbuild_prompt="true"` in your .cfg file
 
