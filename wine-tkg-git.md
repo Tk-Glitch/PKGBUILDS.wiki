@@ -15,7 +15,7 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 **For Debian, Ubuntu and derivatives:**
 
 **Debian based OSes have extremely poor multilib support, requiring a quirky workaround:**
-**note: Pop!_OS is the worst at this, and can't build lib32-wine in a multilib env currently.**
+!! note: Pop!_OS is the worst at this, and can't build lib32-wine in a multilib env currently. !!
 
 You'll need to run `sudo dpkg --add-architecture i386` and `sudo apt get update` to allow for multilib work.
 
