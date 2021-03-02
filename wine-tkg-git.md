@@ -14,7 +14,7 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 
 **For Debian, Ubuntu and derivatives:**
 
-**Debian based OSes have extremely poor multilib support, requiring a quirky workaround:**
+**Debian based OSes have extremely poor multilib support, requiring a quirky workaround (which is handled in our build system)**
 
 !! note: Pop!_OS is the worst at this, and can't build lib32-wine in a multilib env currently. !!
 
