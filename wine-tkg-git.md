@@ -18,7 +18,7 @@ On Arch and other pacman distros, the PKGBUILD will resolve the required depende
 
 !! note: Pop!_OS is the worst at this, and can't build lib32-wine in a multilib env currently. !!
 
-In your customization.cfg or external config file, set the following:
+In your customization.cfg (proton-tkg.cfg for proton-tkg) or external config file, set the following:
 ```
 # Set to the distro of your choice to attempt dependency resolution. Valid options are "debuntu" (for debian, ubuntu and similar), "fedora" or "archlinux".
 _nomakepkg_dep_resolution_distro="debuntu"
@@ -28,7 +28,7 @@ _nomakepkg_dep_resolution_distro="debuntu"
 
 **For Fedora and derivatives:**
 
-In your customization.cfg or external config file, set the following:
+In your customization.cfg (proton-tkg.cfg for proton-tkg) or external config file, set the following:
 ```
 # Set to the distro of your choice to attempt dependency resolution. Valid options are "debuntu" (for debian, ubuntu and similar), "fedora" or "archlinux".
 _nomakepkg_dep_resolution_distro="fedora"
